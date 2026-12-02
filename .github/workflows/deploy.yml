@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
       - name: Unpack the app
-        run: mkdir app && unzip -q carnet-source.zip -d app
+        run: cp -r carnet-source app
       - name: Install
         working-directory: app
         run: npm install --no-audit --no-fund
