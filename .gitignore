@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.cache/
+public/ex/
+public/exercises.json
+public/*.png
+package-lock.json
